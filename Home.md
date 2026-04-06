@@ -31,7 +31,9 @@ A live AI-powered chatbot platform that helps users understand and complete gove
   </tr>
 </table>
 
-Theme music: 
+Theme music: A collection of our favorite music: 
+- Take Five by The Dave Brubeck Quartet
+- Bored by Laufey 
 
 
 ## Team Member Matrix
