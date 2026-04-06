@@ -45,7 +45,7 @@ Theme music: A collection of our favorite music:
 | Ruba    | Front-end, web, app, and API development            | Witty, curious, interdisciplinary        | Growth in backend, cloud, and database, as well as product management          | Cloud management, CI/CD setup     |
 
 ## Team Communication
-* Our team will mainly communicate internally over messages; we use the Slack team #team-10-spring26 to interface with our TA.
+* Our team will mainly communicate internally over messages; we use the Slack team [#team-10-spring26](https://stanford.enterprise.slack.com/archives/C0AQDJM3007) to interface with our TA.
 * Our team will meet weekly on Thursday at 7 pm.
 * Teaching team can reach us through our Stanford e-mails:
   - rubahmed@stanford.edu
