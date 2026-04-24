@@ -20,7 +20,7 @@ We did not collect quantitative usability metrics (e.g., task completion time or
 
 **Data Collected**
 
-| Theme | Interview 1 — Refugee | Interview 2 — Congolese immigrant | Key insight | Design implication |
+| Theme | Interview 1 — Refugee | Interview 2 — Congolese immigrant |  Interview 3 — Chinese immigrant | Key insight | Design implication |
 |---|---|---|---|---|
 | Document clarity | "I don't know what document first" — unsure which docs to upload | Upload box felt clear, but missing instructions on what the outcome will be | Users understand the upload mechanic but not what to upload or why | Add contextual examples (e.g., "green card form," "asylum paper") and an explanation of what happens after upload |
 | Language & literacy | "English little bit hard, simple but still some words big for me" | "I speak English okay, but still prefer French option" — noticed and appreciated language switcher | Even English-literate users prefer native language; plain language is essential across all copy | Prioritize multilingual support; audit all UI text for complexity; avoid legal/bureaucratic jargon |
