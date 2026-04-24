@@ -9,7 +9,7 @@ We also made it clear to all the interviewees that we were not testing them, but
 
 **Real-Time Interactions with Target Audience**
 
-We interacted with 5 users in real time, one per team member, conducting 1:1 interviews with each. The five interviews are documented here, with some representing our immigrant user segment: a recently arrived refugee and a Congolese immigrant.
+We interacted with 5 users in real time, conducting 1:1 interviews with each, with one interview completed per team member. The five interviews are documented here and represent key segments of our target audience, including a recently arrived refugee, a Congolese immigrant, and Chinese immigrant parents with limited English proficiency. Overall, these interviews helped us better understand the challenges faced by users with varying levels of language fluency and familiarity with government processes.
 
 **Prototypes & Response Measurement**
 
