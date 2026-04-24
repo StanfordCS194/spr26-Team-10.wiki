@@ -31,3 +31,17 @@ We did not collect quantitative usability metrics (e.g., task completion time or
 | *(add interview)* | | | | |
 
 **PRD Updates**
+
+Here are the PRD updates we need to do based on what we learned from the interviews: 
+1. Add contextual document examples. 
+Add example document names (green card, asylum paper) to the upload prompt so users know what to gather before starting.
+2. Show Post-upload progress flow.
+The upload screen must communicate what happens next. Add a visible step indicator or outcome preview immediately after upload.
+3. Elevate priority for multilingual support.
+Language switching was specifically noticed and appreciated. Expand from language switcher to full localization including plain-language copy review.
+4. Elevate priority for Trust-building features.
+Some users hesitated to upload official documents. Add a sample demo result, strengthen the privacy notice, and consider a "what we do with your document" explainer.
+5. Nice to have feature: Voice readout.
+One user explicitly requested audio guidance ("like it talk to me"). Log as a planned accessibility feature for V2.
+6. Scope expansion of per question form guidance.
+Users expect the product to explain each individual form question, not just accept the document. The PRD should explicitly scope this as a core feature, not an enhancement.
