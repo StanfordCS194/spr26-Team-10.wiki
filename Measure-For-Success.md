@@ -57,9 +57,9 @@
       <td class="kpi-yellow"></td>
     </tr>
     <tr>
-      <td class="kpi-plain">&lt;Anything you can measure that shows you are progressing toward your OKR&gt;</td>
-      <td class="kpi-plain">&lt;The user behaviors examples above are great, but KPIs can also be performance or functionality related if that rolls up to your OKR&gt;</td>
-      <td class="kpi-plain">&lt;any measurable thing that gives you signal toward achieving your OKR&gt;</td>
+      <td class="kpi-plain">More than 90% accuracy from the AI model</td>
+      <td class="kpi-plain">We believe that it is extremely important that the model is highly accurate in the responses it gives and the user guidance it gives.</td>
+      <td class="kpi-plain"></td>
     </tr>
     <tr>
       <td class="kpi-purple"></td>
