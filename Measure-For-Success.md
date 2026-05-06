@@ -32,6 +32,16 @@
       <td> Deploy platform to users and measure reactions to it. How frictionless is its use? How much time is it saving for users? How confident are our users with the platform without the need to ask somebody else for clarification? </td>
       <td> 0.5, platform has been deployed on vercel! No user testing yet. </td>
     </tr>
+    <tr class="okr-kr4">
+      <td><strong>KR4</strong></td>
+      <td> Establish persistent backend storage so that all user chat sessions and messages are captured in a structured database, enabling future personalization and analytics. </td>
+      <td> 0.7, Supabase schema deployed (documents, chat_sessions, messages tables); chat route now writes every message to DB. </td>
+    </tr>
+    <tr class="okr-kr5">
+      <td><strong>KR5</strong></td>
+      <td> Build a government form content pipeline that grounds AI responses in verified official sources, reducing hallucination and improving answer accuracy. </td>
+      <td> 0.6, scraper rewired to write directly to Supabase form_reference table; chat route retrieves relevant sections per query. </td>
+    </tr>
   </table>
 
   <!-- ── KPI Table ── -->
@@ -65,6 +75,16 @@
       <td class="kpi-purple">More than 80% task completion</td>
       <td class="kpi-purple">We believe that it will be important for users to start and finish the task of filling their government forms or returning to complete the task.</td>
       <td class="kpi-purple"></td>
+    </tr>
+    <tr>
+      <td class="kpi-plain">% of chat sessions successfully persisted to the database</td>
+      <td class="kpi-plain">Every chat session and message should be reliably stored in Supabase. A high persistence rate confirms backend stability and enables future features like session history and personalization.</td>
+      <td class="kpi-plain">Target: >99% persistence rate; currently tracking via messages table.</td>
+    </tr>
+    <tr>
+      <td class="kpi-plain">% of AI responses grounded in official form reference content</td>
+      <td class="kpi-plain">Measures how often the chat route successfully retrieves relevant content from the form_reference table to include in the AI prompt, reducing hallucination and improving answer reliability.</td>
+      <td class="kpi-plain">Target: >80% of queries return at least one matching reference row.</td>
     </tr>
   </table>
 
