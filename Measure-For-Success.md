@@ -54,12 +54,12 @@
     <tr>
       <td class="kpi-plain"> # of prompts sent per section/question on the form per user </td>
       <td class="kpi-green"> The scraper digests the blank form and is able to know how many sections/questions there are. This KPI tracks the number of prompts per section/question on the form per user. The more a user has to prompt the platform for more information, the more there is friction in the user experience. </td>
-      <td class="kpi-green"> </td>
+      <td class="kpi-green"> Target: <1.5 prompts per field. More often than not, a field should be filled with just one prompt.</td>
     </tr>
     <tr>
       <td class="kpi-plain">% of users who use platform for more than 1 form </td>
       <td class="kpi-plain"> We believe that a user returning to use the platform again is a measure of user satisfaction. </td>
-      <td class="kpi-plain"></td>
+      <td class="kpi-plain">Target: >80% of users who filled a form return.</td>
     </tr>
     <tr>
       <td class="kpi-plain"></td>
@@ -67,14 +67,14 @@
       <td class="kpi-yellow"></td>
     </tr>
     <tr>
-      <td class="kpi-plain">More than 90% accuracy from the AI model</td>
+      <td class="kpi-plain">AI model factual accuracy rate (%age)</td>
       <td class="kpi-plain">We believe that it is extremely important that the model is highly accurate in the responses it gives and the user guidance it gives.</td>
-      <td class="kpi-plain"></td>
+      <td class="kpi-plain">Target: >95% of AI responses have no errors that would cause an incorrect form field</td>
     </tr>
     <tr>
-      <td class="kpi-purple">More than 80% task completion</td>
+      <td class="kpi-purple">Task completion rate (%age)</td>
       <td class="kpi-purple">We believe that it will be important for users to start and finish the task of filling their government forms or returning to complete the task.</td>
-      <td class="kpi-purple"></td>
+      <td class="kpi-purple">Target: >80% of tasks started by a user are completed within 48 hours.</td>
     </tr>
     <tr>
       <td class="kpi-plain">% of chat sessions successfully persisted to the database</td>
