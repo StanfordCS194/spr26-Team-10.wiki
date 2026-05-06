@@ -59,12 +59,10 @@
     <tr>
       <td class="kpi-plain">More than 90% accuracy from the AI model</td>
       <td class="kpi-plain">We believe that it is extremely important that the model is highly accurate in the responses it gives and the user guidance it gives.</td>
-      <td class="kpi-plain"></td>
     </tr>
     <tr>
-      <td class="kpi-purple"></td>
-      <td class="kpi-purple"></td>
-      <td class="kpi-purple"></td>
+      <td class="kpi-purple">More than 80% task completion</td>
+      <td class="kpi-purple">We believe that it will be important for users to start and finish the task of filling their government forms or returning to complete the task.</td>
     </tr>
   </table>
 
