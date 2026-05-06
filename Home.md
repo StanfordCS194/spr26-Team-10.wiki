@@ -28,6 +28,10 @@ A live AI-powered chatbot platform that helps users understand and complete gove
       <img src="https://github.com/user-attachments/assets/a6485a3b-407f-41aa-8f5f-42a141077870" width="150" height="150" style="border-radius: 25%; object-fit: cover;"/><br/>
       <b>Stephen</b>
     </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/2ac802aa-8296-4ff1-a195-98f1d357b74a" width="150" height="150" style="border-radius: 25%; object-fit: cover;"/><br />
+      <b>Eric</b>
+    </td>
   </tr>
 </table>
 
@@ -43,6 +47,8 @@ Theme music: A collection of our favorite music:
 | Eva     | App dev (iOS & Android), full stack                 | Meticulous, funny, engaged               | Cloud, deployment, Figma design skills                                         | Figma prototyping, cloud          |
 | Tyler   | App/web development, full stack                     | Goal oriented, easy to work with, disciplined | AI integration, product management                                        | AI API integration                |
 | Ruba    | Front-end, web, app, and API development            | Witty, curious, interdisciplinary        | Growth in backend, cloud, and database, as well as product management          | Cloud management, CI/CD setup     |
+| Eric.   | Backend development, ML stack, deel learning.       | Curious, problem-driven, explicit communicator | Collaboration in industry-ish setting   | UX, databases, distributed/scaled systems
+
 
 ## Team Communication
 * Our team will mainly communicate internally over messages; we use the Slack team [#team-10-spring26](https://stanford.enterprise.slack.com/archives/C0AQDJM3007) to interface with our TA.
@@ -52,3 +58,4 @@ Theme music: A collection of our favorite music:
   - moraa@stanford.edu
   - any14483@stanford.edu
   - thuang26@stanford.edu
+  - eriche26@stanford.edu
