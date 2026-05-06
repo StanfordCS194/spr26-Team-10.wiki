@@ -14,23 +14,23 @@
     </tr>
     <tr class="okr-o">
       <td><strong>O</strong></td>
-      <td></td>
-      <td></td>
+      <td> Make completing forms and understanding daily government correspondence accessible and easy for everyone </td>
+      <td> 0.6, MVP done </td>
     </tr>
     <tr class="okr-kr1">
       <td><strong>KR1</strong></td>
-      <td></td>
-      <td></td>
+      <td> Research the users' biggest pain points: what specifically makes completing forms hard? Is it the language barrier, the legal jargon, the sheer amount of text? </td>
+      <td> 0.8, customer research analysis done, sample pool is a little small, want to grow it to get a more accurate picture. </td>
     </tr>
     <tr class="okr-kr2">
       <td><strong>KR2</strong></td>
-      <td></td>
-      <td></td>
+      <td> Identify 3+ features we can use to tackle these pain points while providing an easy to use and frictionless platform</td>
+      <td> 0.7, PRD completed and reiterated upon, features are clearly outlined and identified. </td>
     </tr>
     <tr class="okr-kr3">
       <td><strong>KR3</strong></td>
-      <td></td>
-      <td></td>
+      <td> Deploy platform to users and measure reactions to it. How frictionless is its use? How much time is it saving for users? How confident are our users with the platform without the need to ask somebody else for clarification? </td>
+      <td> 0.5, platform has been deployed on vercel! No user testing yet. </td>
     </tr>
   </table>
 
@@ -42,19 +42,19 @@
       <th class="kpi-header" style="width:250px;">Relevant Metrics and Notes</th>
     </tr>
     <tr>
-      <td class="kpi-plain">Avg session duration</td>
-      <td class="kpi-green">Time tracked from application launch to 10+ minutes of inactivity, subtracting the period of time from total time - last action to account for inactivity (we assume the user forgot to exit app)</td>
-      <td class="kpi-green">In external playtests of live experiences, users spent an average of 190 seconds doing X which exceeded our goal</td>
+      <td class="kpi-plain"> # of prompts sent per section/question on the form per user </td>
+      <td class="kpi-green"> The scraper digests the blank form and is able to know how many sections/questions there are. This KPI tracks the number of prompts per section/question on the form per user. The more a user has to prompt the platform for more information, the more there is friction in the user experience. </td>
+      <td class="kpi-green"> </td>
     </tr>
     <tr>
-      <td class="kpi-plain">% of users who return within 1st week of use</td>
-      <td class="kpi-plain"></td>
+      <td class="kpi-plain">% of users who use platform for more than 1 form </td>
+      <td class="kpi-plain"> We believe that a user returning to use the platform again is a measure of user satisfaction. </td>
       <td class="kpi-plain"></td>
     </tr>
     <tr>
-      <td class="kpi-plain"># of clicks clicks/# of options selected per session per user</td>
-      <td class="kpi-yellow">We believe that clicking or choosing more options is a measure of user engagement</td>
-      <td class="kpi-yellow">Using rapid prototypes we determined users like options presented in list form. We implemented this and saw a 30% increase in clicks per session.</td>
+      <td class="kpi-plain"></td>
+      <td class="kpi-yellow"></td>
+      <td class="kpi-yellow"></td>
     </tr>
     <tr>
       <td class="kpi-plain">&lt;Anything you can measure that shows you are progressing toward your OKR&gt;</td>
