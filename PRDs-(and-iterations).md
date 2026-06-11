@@ -5,7 +5,8 @@ V1, initial PRD:
 
 
 V2, 
-[v2 team 10 Product Requirements Document (PRD) (1).pdf](https://github.com/user-attachments/files/28817655/v2.team.10.Product.Requirements.Document.PRD.1.pdf)
+[v2 team 10 Product Requirements Document (PRD) (3).pdf](https://github.com/user-attachments/files/28817710/v2.team.10.Product.Requirements.Document.PRD.3.pdf)
+
 
 
 
